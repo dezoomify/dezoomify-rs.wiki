@@ -25,7 +25,7 @@ Here, you need to either know or guess the the URL format for the tiles. In our 
 {scheme}://{server}{/prefix}/{identifier}/{region}/{size}/{rotation}/{quality}.{format}
 ```
 
-Using the information acquired in stage 1, we can construct our url for our case: 
+Using the information acquired in stage 1, we can construct the url for our case: 
 
 ```
 http://www.asmilano.it/fast/iipsrv.fcgi?IIIF=/opt/divenire/files/./tifs/05/36/536765.tif/X,Y,512,512/512,512/0/native.jpg
