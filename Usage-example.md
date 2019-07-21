@@ -15,7 +15,26 @@ that supports the [IIIF protocol](https://iiif.io/api/image/2.1/). Reading its d
 http://www.asmilano.it/fast/iipsrv.fcgi?IIIF=/opt/divenire/files/./tifs/05/36/536765.tif/info.json
 ```
 
-Loading this URL, you get the information you need to construct the URL in stage 2.
+Loading this URL, you get the information you need to construct the URL in stage 2:
+
+```json
+{
+  "@context" : "http://iiif.io/api/image/2/context.json",
+  "@id" : "http://www.asmilano.it/fast/iipsrv.fcgi?IIIF=/opt/divenire/files/./tifs/05/36/536765.tif",
+  "protocol" : "http://iiif.io/api/image",
+  "width" : 15001,
+  "height" : 48002,
+  "tiles" : [
+     { "width" : 512, "height" : 512, "scaleFactors" : [ 1, 2, 4, 8, 16, 32, 64, 128 ] }
+  ],
+  "profile" : [
+     "http://iiif.io/api/image/2/level1.json",
+     { "formats" : [ "jpg" ],
+       "qualities" : [ "native","color","gray" ],
+       "supports" : ["regionByPct","sizeByForcedWh","sizeByWh","sizeAboveFull","rotationBy90s","mirroring","gray"] }
+  ]
+}
+```
 
 ## Stage 2: construct the URL template
 
@@ -40,6 +59,8 @@ We start by copy-pasting the [`example.yaml`](https://github.com/lovasoa/dezoomi
  * We set `url_template` to the url pattern we found in step 2
  * We set the variables according to what we got in step 1
  * We set `Referer` to the URL of the initial web page on which we found the zoomable image.
+
+This gives us the following file:
 
 ```yaml
 url_template: "http://www.asmilano.it/fast/iipsrv.fcgi?IIIF=/opt/divenire/files/./tifs/05/36/536765.tif/{{x}},{{y}},512,512/512,512/0/native.jpg"
