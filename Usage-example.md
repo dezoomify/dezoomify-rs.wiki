@@ -92,3 +92,5 @@ Where:
  * `dezoomify-rs` is the path to which you downloaded [the executable file for your platform](https://github.com/lovasoa/dezoomify-rs/releases/latest),
  * `tiles.yaml` is the path to which you saved the file created in the previous step.
  * `result.jpg` is the path to the image file you want to create. 
+
+Then just wait for the program to finish (this can take some time if the number of tiles to download is large), and open `result.jpg`: your image should be there !
