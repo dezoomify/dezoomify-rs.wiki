@@ -54,7 +54,7 @@ This will return a single 512 x 512 tile taken at position `{{x}}`, `{{y}}` in t
 
 ## Stage 3: create a `tiles.yaml` file
 
-We start by copy-pasting the [`example.yaml`](https://github.com/lovasoa/dezoomify-rs/blob/master/example.yaml) file.
+We start by copy-pasting the [`example.yaml`](https://github.com/lovasoa/dezoomify-rs/blob/master/example.yaml) file, and then we modify it:
 
  * We set `url_template` to the url pattern we found in step 2
  * We set the variables according to what we got in step 1
@@ -79,3 +79,16 @@ variables:
 headers:
   Referer: "http://www.asmilano.it/Divenire/document.htm?idDoc=10637440&idUa=10637439&first=0&last=0"
 ```
+
+## Stage 4: launch dezoomify-rs
+
+Open a terminal and launch:
+
+```
+dezoomify-rs tiles.yaml result.jpg
+```
+
+Where:
+ * `dezoomify-rs` is the path to which you downloaded [the executable file for your platform](https://github.com/lovasoa/dezoomify-rs/releases/latest),
+ * `tiles.yaml` is the path to which you saved the file created in the previous step.
+ * `result.jpg` is the path to the image file you want to create. 
