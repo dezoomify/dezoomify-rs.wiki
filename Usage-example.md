@@ -1,6 +1,10 @@
 This page describes how to use the tool, following a concrete example.
 
+We are trying to dezoomify [this image](http://www.asmilano.it/Divenire/document.htm?idDoc=10637440&idUa=10637439&first=0&last=0), and we already found a single tile URL:
 
+```
+http://www.asmilano.it/fast/iipsrv.fcgi?FIF=/opt/divenire/files/./tifs/05/36/536765.tif&JTL=7,2423
+```
 
 ## Stage 1: Find the meta-information associated to your zoomable image
 
