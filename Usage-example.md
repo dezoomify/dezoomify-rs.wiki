@@ -28,7 +28,33 @@ Here, you need to either know or guess the the URL format for the tiles. In our 
 Using the information acquired in stage 1, we can construct the url for our case: 
 
 ```
-http://www.asmilano.it/fast/iipsrv.fcgi?IIIF=/opt/divenire/files/./tifs/05/36/536765.tif/X,Y,512,512/512,512/0/native.jpg
+http://www.asmilano.it/fast/iipsrv.fcgi?IIIF=/opt/divenire/files/./tifs/05/36/536765.tif/{{x}},{{y}},512,512/512,512/0/native.jpg
 ```
 
-This will return a single 512 x 512 tile taken at position `X,Y` in the image.
+This will return a single 512 x 512 tile taken at position `{{x}}`, `{{y}}` in the image.
+
+## Stage 3: create a `tiles.yaml` file
+
+We start by copy-pasting the [`example.yaml`](https://github.com/lovasoa/dezoomify-rs/blob/master/example.yaml) file.
+
+ * We set `url_template` to the url pattern we found in step 2
+ * We set the variables according to what we got in step 1
+ * We set `Referer` to the URL of the initial web page on which we found the zoomable image.
+
+```yaml
+url_template: "http://www.asmilano.it/fast/iipsrv.fcgi?IIIF=/opt/divenire/files/./tifs/05/36/536765.tif/{{x}},{{y}},512,512/512,512/0/native.jpg"
+
+variables:
+  - name: x
+    from: 0
+    to: 15001 # Image width, taken from stage 1
+    step: 512 # Tile width, taken from stage 1
+
+  - name: y
+    from: 0
+    to: 48002 # Image height
+    step: 512 # Tile height
+
+headers:
+  Referer: "http://www.asmilano.it/Divenire/document.htm?idDoc=10637440&idUa=10637439&first=0&last=0"
+```
