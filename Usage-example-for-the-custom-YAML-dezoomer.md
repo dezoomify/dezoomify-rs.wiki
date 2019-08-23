@@ -8,6 +8,10 @@ http://www.asmilano.it/fast/iipsrv.fcgi?FIF=/opt/divenire/files/./tifs/05/36/536
 
 ## Stage 1: Find the meta-information associated to your zoomable image
 
+Here is the information we need to find:
+ - the high-resolution image dimensions (width and height in pixels)
+ - the dimensions of the small image tiles (width and height in pixels)
+
 There are several methods for this, depending on the zoomable image service. In your case, the `iipsrv.fcgi` in the URL leads us to the [IIP image server](https://iipimage.sourceforge.io/) 
 that supports the [IIIF protocol](https://iiif.io/api/image/2.1/). Reading its documentation, you see that you can get the meta-information by constructing an url ending in `info.json`, in your case : 
 
@@ -79,6 +83,8 @@ variables:
 headers:
   Referer: "http://www.asmilano.it/Divenire/document.htm?idDoc=10637440&idUa=10637439&first=0&last=0"
 ```
+
+In other cases, the expected `x` and `y` values in the template URLs must refer to the row and column of the tile instead of the position of the tile inside the image.
 
 ## Stage 4: launch dezoomify-rs
 
