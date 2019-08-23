@@ -84,7 +84,24 @@ headers:
   Referer: "http://www.asmilano.it/Divenire/document.htm?idDoc=10637440&idUa=10637439&first=0&last=0"
 ```
 
-In other cases, the expected `x` and `y` values in the template URLs must refer to the row and column of the tile instead of the position of the tile inside the image.
+In other cases, the expected `x` and `y` values in the template URLs must refer to the row and column of the tile instead of the position of the tile inside the image. Here is an example for a 6824 x 17025 image with a tile size of 256 x 256:
+
+```yaml
+url_template: "http://0.tiles.dx.artsmia.org/1743/7/{{x/256}}/{{y/256}}.jpg"
+
+variables:
+  - name: x
+    from: 0
+    to: 6824 # Image width, taken from stage 1
+    step: 256 # Tile width, taken from stage 1
+
+  - name: y
+    from: 0
+    to: 17025 # Image height
+    step: 256 # Tile height
+```
+
+Notice how we divided `x` and `y` by the tile size in the URL template in order to get the column and row number.
 
 ## Stage 4: launch dezoomify-rs
 
