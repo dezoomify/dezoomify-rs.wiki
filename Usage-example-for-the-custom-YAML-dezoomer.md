@@ -37,9 +37,9 @@ We start by copy-pasting the [`example.yaml`](https://github.com/lovasoa/dezoomi
  * We set `Referer` to the URL of the initial web page on which we found the zoomable image.
  * If we don't have an `x` and `y` variables, we use `x_template` and `y_template` to specify how to compute the x and y position of each tile.
 
-## Examples
+### Examples
 
-### tile number by axis in the URL
+#### tile number by axis in the URL
 
 ```yaml
 url_template: "http://example.com/my_image/{{x}}/{{y}}.jpg"
@@ -53,7 +53,7 @@ headers:
   Referer: "http://example.com/"
 ```
 
-### Tile coordinates in pixels in the URL
+#### Tile coordinates in pixels in the URL
 
 ```yaml
 url_template: "http://example.com/view.php?img=my_image&x={{x}}&y={{y}}&size=256"
@@ -62,7 +62,7 @@ variables:
   - { name: x, from: 0, to: 850, step: 256 } # Image height, in pixels
 ```
 
-### Tile index in the url
+#### Tile index in the url
 
 ```yaml
 url_template: "http://example.com/my_image/{{i}}.jpg"
