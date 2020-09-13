@@ -39,6 +39,8 @@ We start by copy-pasting the [`example.yaml`](https://github.com/lovasoa/dezoomi
 
 ## Examples
 
+### Tile numbers in the URL
+
 ```yaml
 url_template: "http://example.com/my_image/{{x}}/{{y}}.jpg"
 x_template: "x * tile_size"
@@ -49,6 +51,25 @@ variables:
   - { name: tile_size, value: 256 }
 headers:
   Referer: "http://example.com/"
+```
+
+### Tile coordinates in the URL
+
+```yaml
+url_template: "http://example.com/view.php?img=my_image&x={{x}}&y={{y}}&size=256"
+variables:
+  - { name: x, from: 0, to: 1200 } # Total number of tile
+```
+
+### Tile number in the url
+
+```yaml
+url_template: "http://example.com/my_image/{{i}}.jpg"
+x_template: "i % horizontal_tiles"
+y_template: "i / horizontal_tiles"
+variables:
+  - { name: i, from: 0, to: 1200 } # Image width, in pixels
+  - { name: horizontal_tiles, value: 60 } # Number of tiles on the x axis
 ```
 
 ## Stage 4: launch dezoomify-rs
