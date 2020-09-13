@@ -46,8 +46,8 @@ url_template: "http://example.com/my_image/{{x}}/{{y}}.jpg"
 x_template: "x * tile_size"
 y_template: "y * tile_size"
 variables:
-  - { name: x, from: 0, to: 12 } # Image width, in tiles
-  - { name: y, from: 0, to: 89 } # Image height, in tiles
+  - { name: x, from: 0, to: 12 } # Number of tiles on the x axis
+  - { name: y, from: 0, to: 89 } # Number of tiles on the y axis
   - { name: tile_size, value: 256 }
 headers:
   Referer: "http://example.com/"
@@ -58,8 +58,8 @@ headers:
 ```yaml
 url_template: "http://example.com/view.php?img=my_image&x={{x}}&y={{y}}&size=256"
 variables:
-  - { name: x, from: 0, to: 1200, step: 256 } # Total number of tile
-  - { name: x, from: 0, to: 850, step: 256 } # Total number of tile
+  - { name: x, from: 0, to: 1200, step: 256 } # Image width, in pixels
+  - { name: x, from: 0, to: 850, step: 256 } # Image height, in pixels
 ```
 
 ### Tile index in the url
@@ -69,7 +69,7 @@ url_template: "http://example.com/my_image/{{i}}.jpg"
 x_template: "i % horizontal_tiles"
 y_template: "i / horizontal_tiles"
 variables:
-  - { name: i, from: 0, to: 1200 } # Image width, in pixels
+  - { name: i, from: 0, to: 1200 } # Total number of tiles
   - { name: horizontal_tiles, value: 60 } # Number of tiles on the x axis
 ```
 
