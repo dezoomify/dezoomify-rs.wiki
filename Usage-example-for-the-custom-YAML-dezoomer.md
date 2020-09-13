@@ -45,7 +45,7 @@ x_template: "x * tile_size"
 y_template: "y * tile_size"
 variables:
   - { name: x, from: 0, to: 12 } # Image width, in tiles
-  - { name: x, from: 0, to: 89 } # Image height, in tiles
+  - { name: y, from: 0, to: 89 } # Image height, in tiles
   - { name: tile_size, value: 256 }
 headers:
   Referer: "http://example.com/"
