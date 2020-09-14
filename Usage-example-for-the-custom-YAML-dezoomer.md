@@ -111,7 +111,7 @@ variables:
 
 <td>
 
-** Generated tile URLs**
+**Generated tile URLs**
 
 ```
 http://example.com/tile_0.jpg	http://example.com/tile_1.jpg	http://example.com/tile_2.jpg
