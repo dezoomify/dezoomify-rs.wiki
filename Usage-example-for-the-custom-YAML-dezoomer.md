@@ -71,12 +71,29 @@ http://example.com/my_image/0/3.jpg	http://example.com/my_image/1/3.jpg	http://e
 
 #### Tile coordinates in pixels in the URL
 
+<table>
+<td>
+
 ```yaml
-url_template: "http://example.com/view.php?img=my_image&x={{x}}&y={{y}}&size=256"
+url_template: "http://example.com/view.php?x={{x}}&y={{y}}"
 variables:
   - { name: x, from: 0, to: 1200, step: 256 } # Image width, in pixels
   - { name: x, from: 0, to: 850, step: 256 } # Image height, in pixels
 ```
+
+<td>
+
+**Generated tile URLs**
+
+```
+http://example.com/view.php?x=0&y=0	http://example.com/view.php?x=256&y=0	http://example.com/view.php?x=512&y=0
+http://example.com/view.php?x=0&y=256	http://example.com/view.php?x=256&y=256	http://example.com/view.php?x=512&y=256
+http://example.com/view.php?x=0&y=512	http://example.com/view.php?x=256&y=512	http://example.com/view.php?x=512&y=512
+http://example.com/view.php?x=0&y=768	http://example.com/view.php?x=256&y=768	http://example.com/view.php?x=512&y=768
+```
+
+</table>
+
 
 #### Tile index in the url
 
