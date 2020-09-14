@@ -77,8 +77,8 @@ http://example.com/my_image/0/3.jpg	http://example.com/my_image/1/3.jpg	http://e
 ```yaml
 url_template: "http://example.com/view.php?x={{x}}&y={{y}}"
 variables:
-  - { name: x, from: 0, to: 1200, step: 256 } # Image width, in pixels
-  - { name: x, from: 0, to: 850, step: 256 } # Image height, in pixels
+  - { name: x, from: 0, to: 512, step: 256 } # Image width, in pixels
+  - { name: x, from: 0, to: 768, step: 256 } # Image height, in pixels
 ```
 
 <td>
@@ -97,14 +97,30 @@ http://example.com/view.php?x=0&y=768	http://example.com/view.php?x=256&y=768	ht
 
 #### Tile index in the url
 
+<table>
+<td>
+
 ```yaml
-url_template: "http://example.com/my_image/{{i}}.jpg"
+url_template: "http://example.com/tile_{{i}}.jpg"
 x_template: "i % horizontal_tiles"
 y_template: "i / horizontal_tiles"
 variables:
-  - { name: i, from: 0, to: 1200 } # Total number of tiles
+  - { name: i, from: 0, to: 11 } # Total number of tiles
   - { name: horizontal_tiles, value: 60 } # Number of tiles on the x axis
 ```
+
+<td>
+
+** Generated tile URLs**
+
+```
+http://example.com/tile_0.jpg	http://example.com/tile_1.jpg	http://example.com/tile_2.jpg
+http://example.com/tile_3.jpg	http://example.com/tile_4.jpg	http://example.com/tile_5.jpg
+http://example.com/tile_6.jpg	http://example.com/tile_7.jpg	http://example.com/tile_8.jpg
+http://example.com/tile_9.jpg	http://example.com/tile_10.jpg	http://example.com/tile_11.jpg
+```
+
+</table>
 
 ## Stage 4: launch dezoomify-rs
 
