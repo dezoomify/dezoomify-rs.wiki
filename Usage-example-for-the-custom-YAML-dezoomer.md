@@ -39,19 +39,35 @@ We start by copy-pasting the [`example.yaml`](https://github.com/lovasoa/dezoomi
 
 ### Examples
 
-#### tile number by axis in the URL
+#### Tile number by axis in the URL
+
+<table>
+<td>
 
 ```yaml
 url_template: "http://example.com/my_image/{{x}}/{{y}}.jpg"
 x_template: "x * tile_size"
 y_template: "y * tile_size"
 variables:
-  - { name: x, from: 0, to: 12 } # Number of tiles on the x axis
-  - { name: y, from: 0, to: 89 } # Number of tiles on the y axis
+  - { name: x, from: 0, to: 2 } # Number of tiles on the x axis
+  - { name: y, from: 0, to: 3 } # Number of tiles on the y axis
   - { name: tile_size, value: 256 }
 headers:
   Referer: "http://example.com/"
 ```
+
+<td>
+
+**Generated tile URLs**
+
+```
+http://example.com/my_image/0/0.jpg	http://example.com/my_image/1/0.jpg	http://example.com/my_image/2/0.jpg
+http://example.com/my_image/0/1.jpg	http://example.com/my_image/1/1.jpg	http://example.com/my_image/2/1.jpg
+http://example.com/my_image/0/2.jpg	http://example.com/my_image/1/2.jpg	http://example.com/my_image/2/2.jpg
+http://example.com/my_image/0/3.jpg	http://example.com/my_image/1/3.jpg	http://example.com/my_image/2/3.jpg
+```
+
+</table>
 
 #### Tile coordinates in pixels in the URL
 
