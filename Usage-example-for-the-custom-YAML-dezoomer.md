@@ -140,3 +140,12 @@ Where:
  * `result.jpg` is the path to the image file you want to create. 
 
 Then just wait for the program to finish (this can take some time if the number of tiles to download is large), and open `result.jpg`: your image should be there !
+
+### Screenshots
+
+![VirtualBox_MSEdge - Win10_28_09_2020_09_20_46](https://user-images.githubusercontent.com/552629/94402608-8f777b00-016c-11eb-92cb-e3684616ca15.png)
+![VirtualBox_MSEdge - Win10_28_09_2020_09_22_46](https://user-images.githubusercontent.com/552629/94402610-90101180-016c-11eb-91c3-60d220c5f325.png)
+![VirtualBox_MSEdge - Win10_28_09_2020_09_23_08](https://user-images.githubusercontent.com/552629/94402611-90101180-016c-11eb-9310-b7d8c3454dc6.png)
+![VirtualBox_MSEdge - Win10_28_09_2020_09_23_20](https://user-images.githubusercontent.com/552629/94402614-90a8a800-016c-11eb-866f-a1d7beba85f2.png)
+![VirtualBox_MSEdge - Win10_28_09_2020_09_23_48](https://user-images.githubusercontent.com/552629/94402616-90a8a800-016c-11eb-9441-3c4ad4d98a2b.png)
+![VirtualBox_MSEdge - Win10_28_09_2020_09_24_30](https://user-images.githubusercontent.com/552629/94402619-91413e80-016c-11eb-9e23-2bb8575b8787.png)
