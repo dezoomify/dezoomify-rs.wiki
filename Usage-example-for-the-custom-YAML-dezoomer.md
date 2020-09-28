@@ -30,12 +30,16 @@ http://example.com/my_image/{{x}}/{{y}}.jpg
 
 ## Stage 3: create a `tiles.yaml` file
 
+Open a new blank plain text file in a text editor. You can use Notepad on Windows, TextEdit on MacOS, or Gedit on Linux. 
+
 We start by copy-pasting the [`example.yaml`](https://github.com/lovasoa/dezoomify-rs/blob/master/example.yaml) file, and then we modify it:
 
  * We set `url_template` to the url pattern we found in step 2
  * We set the variables according to what we got in step 1
  * We set `Referer` to the URL of the initial web page on which we found the zoomable image.
  * If we don't have an `x` and `y` variables, we use `x_template` and `y_template` to specify how to compute the x and y position of each tile.
+
+Then save the file with the name `tiles.yaml`.
 
 ### Examples
 
