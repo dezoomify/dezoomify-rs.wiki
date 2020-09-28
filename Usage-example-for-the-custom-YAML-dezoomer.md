@@ -39,7 +39,7 @@ We start by copy-pasting [the example `tiles.yaml`](https://github.com/lovasoa/d
  * We set `Referer` to the URL of the initial web page on which we found the zoomable image.
  * If we don't have an `x` and `y` variables, we use `x_template` and `y_template` to specify how to compute the x and y position of each tile.
 
-Then save the file with the name `tiles.yaml`.
+Then save the file with the name `tiles.yaml`. Make sure you save it as `tiles.yaml` and **not** `tiles.yaml.txt`. Some text editors tend to add a `.txt` extension to text files. For instance, in Notepad, you have to select _All files (\*.\*)_ under *Save as type*.
 
 ### Examples
 
