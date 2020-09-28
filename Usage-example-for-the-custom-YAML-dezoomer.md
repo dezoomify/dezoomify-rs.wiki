@@ -32,7 +32,7 @@ http://example.com/my_image/{{x}}/{{y}}.jpg
 
 Open a new blank plain text file in a text editor. You can use Notepad on Windows, TextEdit on MacOS, or Gedit on Linux. 
 
-We start by copy-pasting the [`example.yaml`](https://github.com/lovasoa/dezoomify-rs/blob/master/example.yaml) file, and then we modify it:
+We start by copy-pasting [the example `tiles.yaml`](https://github.com/lovasoa/dezoomify-rs/blob/master/tiles.yaml) file, and then we modify it:
 
  * We set `url_template` to the url pattern we found in step 2
  * We set the variables according to what we got in step 1
