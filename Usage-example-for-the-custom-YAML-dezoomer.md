@@ -43,7 +43,9 @@ Then save the file with the name `tiles.yaml`. Make sure you save it as `tiles.y
 
 ### How to fill the variable fields
 
-1. For each variable, dezoomify-rs will generate all of its possible values, going from the indicated `from` value to the `to` value, incrementing it by `step` every time. For instance `{ name: x, from: 0, to: 3, step: 1 }` will generate the values `0, 1, 2, 3`, and { name: x, from: 1, to: 20, step: 5 }` will generate the values `1, 6, 11, 16`.
+1. For each variable, dezoomify-rs will generate all of its possible values, going from the indicated `from` value to the `to` value, incrementing it by `step` every time.
+  - For instance `{ name: x, from: 0, to: 3, step: 1 }` will generate the values x=0, x=1, x=2, and x=3,
+  - and `{ name: x, from: 1, to: 20, step: 5 }` will generate the values x=1, x=6, x=11, and x=16.
 2. For each possible combination of variable values, it will create a tile by interpreting the value of the `url_template` field and downloading an image from it.
 3. Then, it will paste the tile at the value indicated by the `x_template` and `y_template` fields. The default value of the `x_template` field is the variable `x`, and the default value of the `y_template` field is the variable `y`.
 
