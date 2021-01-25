@@ -90,7 +90,7 @@ http://example.com/my_image/0/3.jpg	http://example.com/my_image/1/3.jpg	http://e
 url_template: "http://example.com/view.php?x={{x}}&y={{y}}"
 variables:
   - { name: x, from: 0, to: 512, step: 256 } # Image width, in pixels
-  - { name: x, from: 0, to: 768, step: 256 } # Image height, in pixels
+  - { name: y, from: 0, to: 768, step: 256 } # Image height, in pixels
 ```
 
 <td>
