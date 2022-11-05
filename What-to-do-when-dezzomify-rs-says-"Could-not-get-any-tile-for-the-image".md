@@ -6,10 +6,10 @@ This happens when dezoomify-rs has found the zoomable image protocol according t
 
 ### What to do ?
 
-### If the 
+#### If the 
 
-### If you are using the *Generic Dezoomer*
+#### If you are using the *Generic Dezoomer*
 
 If you are using the *generic* or the *custom YAML* dezoomer, and you see *404* errors, the problem is probably with your input to dezoomify-rs. 
 
-You should check that the URL pattern you are giving to dezoomify-rs corresponds to actual image URLs that you can load in your web browser, and you can follow the [generic dezoomer tutorial]() or the [custom YAML dezoomer tutorial]().
+You should check that the URL pattern you are giving to dezoomify-rs corresponds to actual image URLs that you can load in your web browser, and you can follow the [generic dezoomer tutorial]() or the [custom YAML dezoomer tutorial](https://github.com/lovasoa/dezoomify-rs/wiki/Usage-example-for-the-custom-YAML-dezoomer).
